@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa Calma — Psicólogas</title>
+<meta name="description" content="Consulta de psicólogas en Chile. Atención presencial y en línea para adolescentes, personas adultas y parejas.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Nunito+Sans:wght@400;700&display=swap">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header>
+  <a class="marca" href="#">Casa Calma</a>
+  <nav>
+    <a href="#ayuda">Cómo ayudamos</a>
+    <a href="#equipo">Profesionales</a>
+    <a href="#primera">Primera sesión</a>
+    <a href="#preguntas">Preguntas</a>
+    <a href="#contacto">Contacto</a>
+    <a class="boton" href="#reservar">Pedir hora</a>
+  </nav>
+</header>
+<main>
+<section class="caja dos">
+  <div>
+    <h1>Un lugar para llegar <em>tal como estás</em></h1>
+    <p>Somos un equipo de psicólogas. Acompañamos a adolescentes, personas adultas y parejas, con tiempo, escucha y sin juicios. Presencial y en línea.</p>
+    <div class="acciones"><a class="boton" href="#reservar">Quiero conversar</a><a class="boton suave" href="#equipo">Conocer al equipo</a></div>
+  </div>
+  <div class="arco" id="foto-consulta">Foto de la consulta</div>
+</section>
+
+<section class="agua">
+  <div class="caja angosta centro">
+    <h2>¿Cómo te has sentido últimamente?</h2>
+    <p>No necesitas tener un diagnóstico ni las palabras exactas. Toca lo que más se parezca.</p>
+    <div class="acciones" id="animos"></div>
+    <p id="respuesta" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="caja" id="ayuda">
+  <h2>En qué podemos acompañarte</h2>
+  <div class="rejilla">
+    <div class="tarjeta"><h3>Terapia individual</h3><p>Ansiedad, ánimo bajo, estrés, autoestima y momentos de cambio.</p></div>
+    <div class="tarjeta durazno"><h3>Adolescentes</h3><p>Un espacio propio para entender lo que pasa, con orientación a la familia.</p></div>
+    <div class="tarjeta agua"><h3>Parejas</h3><p>Para volver a escucharse, ordenar conflictos y decidir con calma.</p></div>
+    <div class="tarjeta agua"><h3>Duelo y pérdidas</h3><p>Acompañamiento sin apuros ni plazos para lo que duele.</p></div>
+    <div class="tarjeta"><h3>Maternidad y crianza</h3><p>Embarazo, posparto y las dudas que casi nadie dice en voz alta.</p></div>
+    <div class="tarjeta durazno"><h3>Terapia en línea</h3><p>El mismo cuidado, desde el rincón de tu casa que prefieras.</p></div>
+  </div>
+</section>
+
+<section class="durazno" id="equipo">
+  <div class="caja"><h2>Profesionales</h2><div class="rejilla" id="lista-equipo"></div></div>
+</section>
+
+<section class="caja" id="primera">
+  <h2>Cómo es empezar</h2>
+  <ol class="rejilla pasos">
+    <li><h3>1. Eliges tu hora</h3><p>O nos escribes, y te orientamos sobre con quién atenderte.</p></li>
+    <li><h3>2. Confirmamos</h3><p>Plazo de respuesta: <span data-dato="plazoRespuesta"></span>.</p></li>
+    <li><h3>3. Primera sesión</h3><p>Una conversación para conocernos. Puedes llegar con dudas o en silencio.</p></li>
+  </ol>
+  <div class="rejilla">
+    <div class="tarjeta"><strong>Sesión individual</strong><br><span data-dato="valorIndividual"></span></div>
+    <div class="tarjeta"><strong>Sesión de pareja</strong><br><span data-dato="valorPareja"></span></div>
+    <div class="tarjeta"><strong>Convenios y reembolsos</strong><br><span data-dato="convenios"></span></div>
+  </div>
+</section>
+
+<section class="agua" id="reservar">
+  <div class="caja centro">
+    <h2>Reserva tu hora</h2>
+    <p>Elige con quién quieres atenderte. No se paga al reservar.</p>
+    <div class="acciones" id="elegir"></div>
+    <p id="aviso-agenda" aria-live="polite"></p>
+    <iframe class="agenda" id="agenda" title="Agenda de horas disponibles" hidden></iframe>
+  </div>
+</section>
+
+<!-- TESTIMONIOS INVENTADOS, solo para ver el diseño. Quitar antes de publicar. -->
+<section class="caja" id="testimonios">
+  <h2>Testimonios</h2>
+  <p><strong>Textos de ejemplo:</strong> son inventados y no corresponden a pacientes reales.</p>
+  <div class="rejilla">
+    <figure class="tarjeta" style="margin:0"><blockquote style="margin:0">“Llegué con muchos nervios y desde la primera sesión sentí que podía hablar con calma.”</blockquote><figcaption><br>Persona ficticia 1 · Ejemplo</figcaption></figure>
+    <figure class="tarjeta durazno" style="margin:0"><blockquote style="margin:0">“Aprendí a entender mi ansiedad y a tratarme con más paciencia.”</blockquote><figcaption><br>Persona ficticia 2 · Ejemplo</figcaption></figure>
+    <figure class="tarjeta agua" style="margin:0"><blockquote style="margin:0">“Como pareja volvimos a escucharnos. Fue un espacio amable para los dos.”</blockquote><figcaption><br>Persona ficticia 3 · Ejemplo</figcaption></figure>
+  </div>
+</section>
+
+<section class="caja" id="preguntas">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Lo que converso es confidencial?</summary><p>Sí. Existe secreto profesional, con excepciones por riesgo vital o exigencia legal que te explicamos al comenzar.</p></details>
+  <details><summary>¿Cada cuánto son las sesiones?</summary><p>Lo habitual es partir semanal o quincenal y ajustarlo juntas según tu proceso.</p></details>
+  <details><summary>¿Y si no me siento cómoda o cómodo?</summary><p>Puedes decirlo con libertad. Te ayudamos a cambiar de profesional sin explicaciones largas.</p></details>
+</section>
+
+<section class="durazno" id="contacto">
+  <div class="caja dos">
+    <div>
+      <h2>Cuando quieras, aquí estamos</h2>
+      <p>Escríbenos sin compromiso.</p>
+      <p>Correo: <span data-dato="correo"></span><br>Dirección: <span data-dato="direccion"></span><br>Horario: <span data-dato="horario"></span></p>
+      <a class="boton" data-whatsapp href="#contacto">Escribir por WhatsApp</a>
+    </div>
+    <form id="formulario">
+      <label>¿Cómo te llamamos?<input name="nombre" required autocomplete="name"></label>
+      <label>Correo o teléfono<input name="contacto" required></label>
+      <label>Algo que quieras contarnos (opcional)<textarea name="mensaje" rows="4"></textarea></label>
+      <input class="oculto" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="acepto"><input type="checkbox" required><span>Acepto la <a href="privacidad.html">política de privacidad</a>.</span></label>
+      <button class="boton" type="submit">Enviar mensaje</button>
+      <p id="estado" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="caja">
+    <p><strong>¿Estás en una crisis o en riesgo?</strong> Esta web no atiende urgencias. Llama al <a href="tel:*4141">*4141</a> (prevención del suicidio) o al <a href="tel:131">131</a> (SAMU), o acude al servicio de urgencia más cercano.</p>
+    <p>Casa Calma · <a href="privacidad.html">Política de privacidad</a></p>
+  </div>
+</footer>
+<a class="boton flotante" data-whatsapp href="#contacto">WhatsApp</a>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
